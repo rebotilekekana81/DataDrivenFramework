@@ -1,0 +1,19 @@
+<suite name="TesTcases" >
+    <listeners>
+        <listener class-name="com.test.Listeners.MyListeners"/>
+    </listeners>
+    <test name="ChromeTest">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="TestCases.CreatePortfolio"/>
+        </classes>
+    </test>
+
+    <test name="ChromeTest2">
+        <parameter name="browser" value="chrome"/>
+        <classes>
+            <class name="TestCases.CreatePortfolio"/>
+        </classes>
+    </test>
+
+</suite>
